@@ -25,3 +25,9 @@ For GeeksforGeeks, I watched the official youtube playlist to understand the que
 **[Youtube Explanation](https://www.youtube.com/playlist?list=PLqM7alHXFySG_xvrACK8szXkguVg_uk6W)**
 
 (Questions done: 4/75)
+
+## Interview Coding Questions
+
+For this section, these will be either AI-generated or found through other sources. These are more related to questions related to interviews. These questions however are not real questions related to real interviews I am attending. They are simply exercises that mimic coding interviews.
+
+(Questions done: 1)
